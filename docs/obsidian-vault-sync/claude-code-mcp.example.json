@@ -1,0 +1,14 @@
+{
+  "//": "Claude Code CLI の MCP filesystem サーバ設定例。<VAULT_PATH> を Mac 上の vault 絶対パスに置き換えてください。",
+  "//path_example": "/Users/nobuaki/Documents/obsidian-vault",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "<VAULT_PATH>"
+      ]
+    }
+  }
+}
